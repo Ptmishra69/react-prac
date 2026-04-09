@@ -1,0 +1,43 @@
+.account-card {
+  padding: 20px;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.avatar {
+  position: relative;
+}
+
+.avatar img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+}
+
+.camera {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  background: #7b2ff7;
+  color: white;
+  font-size: 12px;
+  border-radius: 50%;
+  padding: 4px;
+}
+
+.description {
+  margin-top: 16px;
+  color: #666;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+hr {
+  margin-top: 10px;
+  border: 0.5px solid #eee;
+}
